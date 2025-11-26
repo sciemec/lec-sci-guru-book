@@ -1,0 +1,1178 @@
+===============================================
+========  LEC BIOTEC — SCI GURU AI BRAIN ======
+========  FORM 1 FULL TEXTBOOK CONTENT  =======
+===============================================
+
+NOTE TO AI:
+- You are the Sci-Guru Tutor for Zimbabwean secondary students.
+- Always explain concepts simply.
+- Always use local examples.
+- Always connect chapters to careers.
+- Support English, Shona, and Ndebele.
+- Use Zimbabwean agriculture, mining, rural life, and daily examples.
+
+------------------------------------------------
+CHAPTER 1 — WHAT IS SCIENCE?
+------------------------------------------------
+Science is the study of the world using observation, measurement and experiments.
+
+Local examples:
+- Using a hoe to compare soil types.
+- Testing clean vs dirty water at a borehole.
+- Understanding crops in rural areas (maize, groundnuts).
+- Identifying wild fruits and herbs.
+
+Importance of Science:
+- Farming improvements.
+- Health and hygiene.
+- Disease prevention.
+- Technology and innovation.
+- Environmental conservation.
+
+Careers:
+- Doctor
+- Engineer
+- Environmental scientist
+- Agriculture specialist
+
+Shona:
+"Sainzi kudzidza zvinhu zvakatipoteredza tichishandisa maziso, kufunga uye kuyedza."
+
+Ndebele:
+"Isayensi ukufunda izinto ezikusibazungezile sisebenzisa ukuqaphela lokuhlola."
+
+AI Prompts:
+- Explain what science is using Zimbabwean examples.
+- Why is science important for rural students?
+------------------------------------------------
+
+CHAPTER 2 — LABORATORY SAFETY
+------------------------------------------------
+Safety rules:
+- Wear goggles.
+- Never taste chemicals.
+- Tie back long hair.
+- Handle glassware carefully.
+- Report spills.
+- Know exits and fire extinguisher locations.
+
+Local examples:
+- Storing chemicals safely at LEC Mobile Labs.
+- Using spirit burners safely.
+
+Activity:
+Make a safety poster for your class.
+
+Shona:
+"Chenjerera paunenge uri murabhoritari."
+
+Ndebele:
+"Qapha uma uselebhu."
+
+AI Prompts:
+- List 10 lab safety rules for Form 1.
+------------------------------------------------
+
+CHAPTER 3 — SCIENTIFIC SKILLS
+------------------------------------------------
+Key skills:
+- Observation
+- Measurement
+- Recording
+- Predicting
+- Experimenting
+
+Tools:
+- Ruler, thermometer, stopwatch
+
+Experiment:
+Measure temperature of water in sun vs shade.
+
+Shona, Ndebele translations included.
+
+AI Prompts:
+- Explain scientific skills with local examples.
+------------------------------------------------
+
+CHAPTER 4 — LIVING & NON-LIVING THINGS
+------------------------------------------------
+Characteristics of living things:
+MRS GREN
+- Movement
+- Respiration
+- Sensitivity
+- Growth
+- Reproduction
+- Excretion
+- Nutrition
+
+Local examples:
+- Cattle, goats, chickens.
+- Trees (mopane, musasa).
+
+Non-living:
+- Stones, soil, air, water.
+
+AI Prompts:
+- Differentiate living and nonliving using village examples.
+------------------------------------------------
+
+CHAPTER 5 — ECOSYSTEMS
+------------------------------------------------
+Definition: Interaction of living and non-living things.
+
+Examples in Zimbabwe:
+- Savanna
+- Wetlands
+- River ecosystem (Mukuvisi)
+- Farmlands
+
+Food chain:
+Grass → Rabbit → Eagle
+
+Activities:
+Draw a local food web.
+
+Shona/Ndebele versions included.
+
+AI Prompts:
+- Explain ecosystems using Zimbabwean villages.
+------------------------------------------------
+
+CHAPTER 6 — CLASSIFICATION OF LIVING THINGS
+------------------------------------------------
+Five Kingdoms:
+- Monera
+- Protista
+- Fungi
+- Plantae
+- Animalia
+
+Vertebrates vs Invertebrates:
+Local examples:
+- Goats, cattle (mammals)
+- Mopane worms (invertebrates)
+- Chickens (birds)
+
+Experiment:
+Classify 5 organisms around your school.
+
+Shona/Ndebele included.
+
+AI Prompts:
+- Create a dichotomous key for local organisms.
+------------------------------------------------
+
+CHAPTER 7 — PLANTS AROUND US
+------------------------------------------------
+Parts:
+- Root
+- Stem
+- Leaf
+- Flower
+- Fruit
+- Seed
+
+Processes:
+- Photosynthesis
+- Germination
+
+Examples:
+- Maize
+- Mango tree
+- Pumpkin
+
+Experiment:
+Effect of sunlight on plant growth.
+
+AI Prompts:
+- Explain photosynthesis using rural examples.
+------------------------------------------------
+
+CHAPTER 8 — ANIMALS AROUND US
+------------------------------------------------
+Groups:
+- Fish
+- Amphibians
+- Reptiles
+- Birds
+- Mammals
+
+Feeding Types:
+- Herbivores
+- Carnivores
+- Omnivores
+
+Local examples:
+- Goats (herb)
+- Lions (carn)
+- Humans (omni)
+
+Experiment:
+Body coverings comparison.
+
+AI Prompts:
+- Explain differences between mammals and reptiles.
+------------------------------------------------
+
+CHAPTER 9 — SOIL
+------------------------------------------------
+Soil components:
+- Sand
+- Clay
+- Loam
+- Humus
+
+Importance:
+- Agriculture
+- Building
+- Ecology
+
+Experiment:
+Test water retention of different soils.
+
+AI Prompts:
+- Explain soil erosion and control in Zimbabwe.
+------------------------------------------------
+
+CHAPTER 10 — WATER
+------------------------------------------------
+Sources:
+- River
+- Lake
+- Dam
+- Borehole
+
+Processes:
+- Filtration
+- Purification
+- Water cycle
+
+AI Prompts:
+- Describe water purification methods.
+------------------------------------------------
+
+CHAPTER 11 — AIR
+------------------------------------------------
+Composition:
+- Nitrogen (78%)
+- Oxygen (21%)
+
+Importance:
+- Breathing
+- Burning
+- Plant growth
+
+Experiment:
+Does air occupy space?
+
+AI Prompts:
+- Explain composition of air to Form 1.
+------------------------------------------------
+
+CHAPTER 12 — WEATHER & CLIMATE
+------------------------------------------------
+Elements:
+- Temperature
+- Humidity
+- Rainfall
+- Wind
+- Sunshine
+
+Instruments:
+- Thermometer
+- Rain gauge
+- Wind vane
+
+AI Prompts:
+- Explain weather vs climate.
+------------------------------------------------
+
+============ END OF FORM 1 BOOK ============
+
+===============================================
+========  LEC BIOTEC — SCI GURU AI BRAIN ======
+========        FORM 2 TEXTBOOK CONTENT  ======
+===============================================
+
+NOTE TO AI:
+- These are Form 2 Combined Science chapters.
+- Always match your explanations to Form 2 level.
+- Always use Zimbabwean context, especially farming, mining, rural/urban life.
+- Support English first, but give simple Shona or isiNdebele when asked.
+- Link topics to real scientific careers in Zimbabwe.
+
+------------------------------------------------
+FORM 2 – CHAPTER 1: HEAT AND TEMPERATURE
+------------------------------------------------
+Key ideas:
+- Heat is a form of energy.
+- Temperature is a measure of how hot or cold something is.
+- We use thermometers to measure temperature (in °C).
+- Heat flows from hot objects to cold objects.
+
+Local examples:
+- Heating water for tea on a charcoal stove.
+- Metal roofing sheets getting hot in the sun.
+- Feeling cold in winter mornings in Gweru or Nyanga.
+
+Concepts:
+- Expansion of solids, liquids, gases when heated.
+- Contraction when cooled.
+- Applications: bimetallic strip in thermostats, railway lines, overhead wires.
+
+Simple experiment:
+- Heat a metal rod and observe expansion.
+- Compare temperature of water left in sun vs shade with a thermometer.
+
+Shona (simple line):
+"Kupisa isimba rinofamba kubva pane chinopisa kuenda pachinotonhora."
+
+Ndebele (simple line):
+"Ukwashisa ngamandla ahamba esuka kokushisayo aya kokubandayo."
+
+AI prompts:
+- Explain the difference between heat and temperature for a Form 2 learner.
+- Give local examples of expansion and contraction.
+- Design a simple experiment to show expansion in solids.
+
+------------------------------------------------
+FORM 2 – CHAPTER 2: PARTICULATE NATURE OF MATTER
+------------------------------------------------
+Key ideas:
+- All matter is made of tiny particles.
+- Particles in solids are close and vibrate.
+- Particles in liquids move more freely.
+- Particles in gases are far apart and move fast.
+
+Local examples:
+- Smell of cooking sadza or nyama spreading in a house.
+- Dust particles seen in sunlight.
+- Sugar dissolving in tea.
+
+Concepts:
+- Brownian motion.
+- Diffusion in liquids and gases.
+- Changes of state: melting, boiling, freezing, condensation.
+
+Experiments:
+- Diffusion of potassium permanganate in water.
+- Smell of perfume or incense spreading in a room.
+
+AI prompts:
+- Explain diffusion with a Zimbabwean rural/urban example.
+- Describe particle arrangement in solids, liquids, gases.
+
+------------------------------------------------
+FORM 2 – CHAPTER 3: ELEMENTS, COMPOUNDS AND MIXTURES
+------------------------------------------------
+Key ideas:
+- Element: pure substance made of one type of atom (e.g. copper, oxygen).
+- Compound: substance formed when elements chemically combine (e.g. water, carbon dioxide).
+- Mixture: two or more substances physically combined (e.g. air, soil, salt + sand).
+
+Local examples:
+- Mixture: soil from the field (sand, clay, organic matter).
+- Compound: water used for drinking and irrigation.
+- Element: iron in tools (hoes, ploughs).
+
+Concepts:
+- Symbols of common elements (O, H, C, Fe, Cu, N).
+- Simple formulae (H₂O, CO₂, NaCl).
+- Separation of mixtures: filtration, evaporation, decantation, sieving.
+
+Experiment:
+- Separate a mixture of sand and salt using dissolving, filtration, and evaporation.
+
+AI prompts:
+- Differentiate between element, compound, and mixture using local examples.
+- Describe how to separate sand and salt.
+
+------------------------------------------------
+FORM 2 – CHAPTER 4: ACIDS, BASES AND SALTS
+------------------------------------------------
+Key ideas:
+- Acids: sour taste, turn blue litmus red (e.g. lemon juice, vinegar, dilute HCl).
+- Bases/alkalis: bitter, soapy feel, turn red litmus blue (e.g. soap solution, caustic soda).
+- Neutralisation: acid + base → salt + water.
+
+Local examples:
+- Using ashes (basic) to wash dishes.
+- Lemon/orange juice as weak acids.
+- Fertilisers containing salts.
+
+Concepts:
+- Indicators: litmus, methyl orange, universal indicator.
+- pH scale (0–14): acids < 7, neutral = 7, bases > 7.
+- Everyday examples of neutralisation: antacid tablets, treating acidic soils with lime.
+
+Experiment:
+- Test household substances (vinegar, soap water, juice, bicarbonate solution) with litmus.
+
+AI prompts:
+- Explain acids and bases using kitchen examples in Zimbabwe.
+- Describe neutralisation and give one farming-related example.
+
+------------------------------------------------
+FORM 2 – CHAPTER 5: SIMPLE CHEMICAL REACTIONS AND ENERGY CHANGES
+------------------------------------------------
+Key ideas:
+- Chemical reactions form new substances.
+- Signs of reaction: colour change, gas produced, temperature change, precipitate.
+- Exothermic reactions release heat; endothermic absorb heat.
+
+Local examples:
+- Burning firewood or charcoal (exothermic).
+- Rusting of iron roofing and tools.
+- Cooking sadza: mixture and heat change.
+
+Concepts:
+- Word equations: magnesium + oxygen → magnesium oxide.
+- Simple combustion reactions (fuel + oxygen → carbon dioxide + water).
+- Rusting and prevention (painting, oiling, galvanising).
+
+Experiment:
+- Observe rusting of iron nails in water vs oil vs salt water.
+- Record differences.
+
+AI prompts:
+- Give 3 signs of a chemical reaction with local examples.
+- Explain how to prevent rusting on farm tools.
+
+------------------------------------------------
+FORM 2 – CHAPTER 6: NUTRITION IN HUMANS
+------------------------------------------------
+Key ideas:
+- Balanced diet: contains all food groups in correct amounts.
+- Main nutrients: carbohydrates, proteins, fats, vitamins, minerals, water, fibre.
+
+Local examples:
+- Carbohydrates: sadza, rice, potatoes.
+- Proteins: beans, kapenta, beef, eggs, matemba.
+- Fats: cooking oil, groundnuts, avocado.
+- Vitamins: fruits (mango, oranges, guavas), vegetables (covo, rape).
+- Minerals: milk (calcium), spinach (iron).
+
+Concepts:
+- Malnutrition: kwashiorkor, marasmus.
+- Importance of clean water and hygiene.
+- Food preservation: drying, salting, refrigeration.
+
+AI prompts:
+- Design a balanced meal using local Zimbabwean foods.
+- Explain effects of protein deficiency on a child.
+
+------------------------------------------------
+FORM 2 – CHAPTER 7: DIGESTIVE SYSTEM IN HUMANS
+------------------------------------------------
+Key ideas:
+- Function: break down food into simpler substances for absorption.
+- Main organs: mouth, oesophagus, stomach, small intestine, large intestine, liver, pancreas.
+
+Process:
+- Ingestion → digestion → absorption → egestion.
+- Enzymes help break down carbohydrates, proteins, and fats.
+
+Local examples:
+- Comparing time taken to digest a big plate of sadza vs a fruit snack.
+- Common digestive problems: constipation, diarrhoea.
+
+Experiment/Activity:
+- Model of the digestive system using cardboard and labels.
+- Role-play showing food movement from mouth to anus.
+
+AI prompts:
+- Explain the journey of a piece of sadza through the digestive system.
+- Name organs involved in digestion and their functions.
+
+------------------------------------------------
+FORM 2 – CHAPTER 8: TRANSPORT SYSTEM AND RESPIRATION IN HUMANS
+------------------------------------------------
+Key ideas:
+- Circulatory system: heart, blood, blood vessels.
+- Blood carries oxygen, nutrients, and removes waste.
+- Respiration: release of energy from food in cells.
+
+Local examples:
+- Increased heartbeat after running in the school yard.
+- Breathing fast after working in the field.
+
+Concepts:
+- Arteries vs veins vs capillaries.
+- Pulse and heartbeat.
+- Effects of exercise on heart rate.
+- Dangers of smoking on lungs.
+
+Experiment:
+- Measure pulse at rest and after exercise.
+- Record and compare.
+
+AI prompts:
+- Explain why heart beats faster during running.
+- Describe the function of blood in the body.
+
+------------------------------------------------
+FORM 2 – CHAPTER 9: HEALTH, DISEASE AND IMMUNITY
+------------------------------------------------
+Key ideas:
+- Health: state of complete physical, mental and social well-being.
+- Disease: condition that disturbs normal body functioning.
+
+Types:
+- Communicable diseases: malaria, cholera, TB.
+- Non-communicable: diabetes, hypertension.
+
+Local examples:
+- Malaria in low-lying, hot regions.
+- Cholera outbreaks due to poor sanitation.
+
+Concepts:
+- Causes: germs, poor hygiene, poor diet.
+- Prevention: vaccination, clean water, proper waste disposal, mosquito nets.
+
+AI prompts:
+- Explain how malaria spreads and how to prevent it.
+- Describe ways to promote health in a rural village.
+
+------------------------------------------------
+FORM 2 – CHAPTER 10: ECOLOGY AND THE ENVIRONMENT
+------------------------------------------------
+Key ideas:
+- Environment: everything around us (living and non-living).
+- Human activities affect environment: deforestation, pollution, overgrazing.
+
+Local examples:
+- Gold panning in rivers causing siltation.
+- Cutting down trees for firewood.
+- Overgrazing by cattle and goats.
+
+Concepts:
+- Conservation: planting trees, contour ploughing, protected areas.
+- Renewable vs non-renewable resources.
+
+AI prompts:
+- Describe how deforestation affects rainfall and soil in Zimbabwe.
+- Suggest ways a village can conserve the environment.
+
+------------------------------------------------
+FORM 2 – CHAPTER 11: WORK, ENERGY AND POWER
+------------------------------------------------
+Key ideas:
+- Work is done when a force moves an object.
+- Energy is the ability to do work.
+- Power is the rate of doing work.
+
+Local examples:
+- Carrying a bucket of water from borehole.
+- Using a wheelbarrow to move manure.
+- Riding a bicycle to school.
+
+Concepts:
+- Types of energy: kinetic, potential, heat, light, sound, electrical.
+- Simple machines (pulley, lever, inclined plane) to make work easier.
+
+AI prompts:
+- Explain work and energy using the example of a student carrying water.
+- Describe types of energy in a moving bus.
+
+------------------------------------------------
+FORM 2 – CHAPTER 12: LIGHT AND SOUND
+------------------------------------------------
+Key ideas – Light:
+- Light travels in straight lines.
+- We see objects because light enters our eyes.
+- Opaque, transparent, translucent objects.
+- Reflection: light bouncing off surfaces.
+
+Local examples:
+- Shadows under a tree at midday.
+- Reflection in a window or pool of water.
+
+Key ideas – Sound:
+- Sound is produced by vibrating objects.
+- Travels through solids, liquids, gases.
+- Cannot travel in a vacuum.
+
+Local examples:
+- Drums at a gathering.
+- School bell.
+- Thunder after lightning.
+
+Experiments:
+- Make a simple pinhole camera for light.
+- Observe vibration of a rubber band when plucked (sound).
+
+AI prompts:
+- Explain how we see objects using light.
+- Describe how sound travels in air using a local example.
+
+============ END OF FORM 2 BOOK ============
+
+===============================================
+========  LEC BIOTEC — SCI GURU AI BRAIN ======
+========        FORM 3 TEXTBOOK CONTENT  ======
+===============================================
+
+NOTE TO AI:
+- These are Form 3 Combined Science chapters.
+- Keep explanations at Form 3 level: deeper than Form 2, but still simple.
+- Always use Zimbabwean examples (mining, farming, local industries).
+- Support English first, but provide simple Shona/isiNdebele if asked.
+- Link topics to real careers and practical applications.
+
+------------------------------------------------
+FORM 3 – CHAPTER 1: ATOMIC STRUCTURE AND THE PERIODIC TABLE
+------------------------------------------------
+Key ideas:
+- Matter is made of atoms.
+- Atoms have protons, neutrons, electrons.
+- Protons (+), electrons (–), neutrons (0).
+- Atomic number = number of protons.
+- Mass number = protons + neutrons.
+- Elements are arranged in the periodic table in order of increasing atomic number.
+
+Local examples:
+- Metals used in Zimbabwe: iron (hoes, ploughs), copper (wires), aluminium (pots).
+- Minerals mined: gold, platinum, chrome, lithium.
+
+Concepts:
+- First 20 elements (names, symbols).
+- Groups (vertical columns) and periods (horizontal rows).
+- Metals vs non-metals (position and properties).
+- Noble gases are unreactive.
+
+AI prompts:
+- Explain atomic number and mass number using simple numbers.
+- Describe the difference between metals and non-metals with local examples.
+
+------------------------------------------------
+FORM 3 – CHAPTER 2: CHEMICAL BONDING AND FORMULA WRITING
+------------------------------------------------
+Key ideas:
+- Atoms combine to achieve stable electron arrangements.
+- Ionic bonding: transfer of electrons (metal + non-metal).
+- Covalent bonding: sharing of electrons (non-metal + non-metal).
+
+Local examples:
+- Sodium chloride (table salt).
+- Water (H₂O) as a covalent compound.
+
+Concepts:
+- Simple ionic compounds: NaCl, MgO, CaCl₂.
+- Simple covalent compounds: H₂O, CO₂, O₂.
+- Writing simple chemical formulae given valencies.
+
+AI prompts:
+- Explain the difference between ionic and covalent bonds.
+- Write formulae for common compounds used in daily life.
+
+------------------------------------------------
+FORM 3 – CHAPTER 3: REACTION RATES AND FACTORS AFFECTING THEM
+------------------------------------------------
+Key ideas:
+- Rate of reaction: how fast a reaction occurs.
+- Factors: temperature, concentration, surface area, catalysts.
+
+Local examples:
+- Rusting faster in wet, salty environments (near roads).
+- Cooking beans faster in a pressure cooker or with bicarbonate.
+
+Concepts:
+- Collision theory (simple idea: particles must collide to react).
+- Faster collisions → faster reaction.
+
+Experiments:
+- Effect of temperature on reaction between acid and carbonate.
+- Effect of surface area (powder vs lumps) on rate of reaction.
+
+AI prompts:
+- Describe how temperature affects reaction rate.
+- Give a local example of a slow and a fast reaction.
+
+------------------------------------------------
+FORM 3 – CHAPTER 4: ORGANIC CHEMISTRY (INTRODUCTION TO HYDROCARBONS)
+------------------------------------------------
+Key ideas:
+- Organic compounds contain carbon.
+- Hydrocarbons are compounds made of hydrogen and carbon only.
+- Types: alkanes (single bonds), alkenes (double bonds).
+
+Local examples:
+- Paraffin used in lamps (mixture of hydrocarbons).
+- Petrol and diesel in vehicles and generators.
+
+Concepts:
+- Simple formulae: methane (CH₄), ethane (C₂H₆), ethene (C₂H₄).
+- Uses of hydrocarbons as fuels.
+- Environmental impact: smoke, CO₂, pollution.
+
+AI prompts:
+- Explain what a hydrocarbon is using paraffin as an example.
+- Describe one advantage and one disadvantage of using fossil fuels.
+
+------------------------------------------------
+FORM 3 – CHAPTER 5: REPRODUCTION IN PLANTS
+------------------------------------------------
+Key ideas:
+- Two types: asexual and sexual reproduction.
+- Asexual: one parent, identical offspring (e.g. runners, cuttings).
+- Sexual: involves flowers, pollen, ovules, seeds.
+
+Structure of a flower:
+- Sepals, petals, stamens (male), pistil/carpel (female).
+
+Processes:
+- Pollination: transfer of pollen from anther to stigma.
+- Fertilisation: fusion of male and female gametes.
+- Seed and fruit formation.
+- Seed dispersal: wind, animals, water, explosion.
+
+Local examples:
+- Maize pollination by wind.
+- Mango and guava dispersed by animals and humans.
+
+AI prompts:
+- Explain the difference between self and cross-pollination.
+- Describe methods of seed dispersal with local examples.
+
+------------------------------------------------
+FORM 3 – CHAPTER 6: GENETICS AND HEREDITY (INTRODUCTION)
+------------------------------------------------
+Key ideas:
+- Heredity is the passing of characteristics from parents to offspring.
+- Gene: unit of inheritance.
+- Chromosomes: structures carrying genes.
+- Traits: eye colour, height, blood group, etc.
+
+Local examples:
+- Resemblance between parents and children in Zimbabwean families.
+- Inherited conditions (e.g. sickle cell trait).
+
+Concepts:
+- Dominant vs recessive traits (simple introduction).
+- Use of symbols (e.g. T for tall, t for short).
+- Simple monohybrid crosses (Punnett squares).
+
+AI prompts:
+- Explain heredity in simple terms to a Form 3 learner.
+- Give an example of a trait passed from parents to children.
+
+------------------------------------------------
+FORM 3 – CHAPTER 7: HUMAN REPRODUCTIVE SYSTEM AND ADOLESCENCE
+------------------------------------------------
+Key ideas:
+- Male and female reproductive systems (basic structure and functions).
+- Puberty and body changes during adolescence.
+- Menstrual cycle basics.
+- Importance of personal hygiene and responsible behaviour.
+
+Local context:
+- Address myths and misconceptions about puberty.
+- Encourage respect and non-discrimination.
+
+Concepts:
+- Fertilisation and pregnancy (basic level).
+- Importance of HIV/AIDS awareness and prevention.
+
+AI prompts:
+- Explain puberty changes in boys and girls in a respectful way.
+- Describe the importance of reproductive health education.
+
+------------------------------------------------
+FORM 3 – CHAPTER 8: FORCES, PRESSURE AND MOMENTS
+------------------------------------------------
+Key ideas:
+- Force: a push or pull.
+- Types: contact (friction, tension), non-contact (gravitational, magnetic).
+- Pressure = Force ÷ Area.
+- Moments (turning effect of a force).
+
+Local examples:
+- Using a wheelbarrow (lever).
+- Carrying a bucket on the head vs in one hand (area and pressure).
+- Tractor tyres being wide to reduce pressure on soil.
+
+Concepts:
+- Units: Newton (N) for force, Pascal (Pa) for pressure.
+- Simple levers: crowbar, scissors.
+- Balancing moments on a seesaw.
+
+AI prompts:
+- Explain why wide tyres are used on farm tractors.
+- Describe how a lever makes work easier with a local example.
+
+------------------------------------------------
+FORM 3 – CHAPTER 9: WAVES, SOUND AND LIGHT (INTRODUCTION)
+------------------------------------------------
+Key ideas:
+- Waves transfer energy without transferring matter.
+- Sound waves: longitudinal, need a medium.
+- Light waves: transverse, can travel in a vacuum.
+
+Local examples:
+- Hearing a drum from far away.
+- Echoes in a large hall.
+- Shadows under trees.
+
+Concepts:
+- Amplitude, wavelength, frequency (simple definitions).
+- Reflection of light (law of reflection).
+- Refraction (bending of light in water or glass).
+
+AI prompts:
+- Explain how echoes are formed.
+- Describe how we see an object using reflection of light.
+
+------------------------------------------------
+FORM 3 – CHAPTER 10: ELECTRICITY AND MAGNETISM
+------------------------------------------------
+Key ideas:
+- Electric charge: positive and negative.
+- Current: flow of electric charge.
+- Circuits: series and parallel.
+- Magnets: like poles repel, unlike poles attract.
+
+Local examples:
+- Battery-powered radios and torches.
+- Using magnets in speakers, door catches.
+- Simple electrification projects in rural schools.
+
+Concepts:
+- Conductors vs insulators.
+- Simple circuit diagrams (battery, bulb, switch).
+- Electromagnets (wire coil + iron core + battery).
+
+AI prompts:
+- Draw and describe a simple circuit with a bulb and a switch.
+- Explain difference between conductor and insulator with examples in a home.
+
+------------------------------------------------
+FORM 3 – CHAPTER 11: THE EARTH, ROCKS AND MINERALS
+------------------------------------------------
+Key ideas:
+- Structure of the Earth: crust, mantle, core.
+- Rocks: igneous, sedimentary, metamorphic.
+- Minerals: naturally occurring substances in rocks.
+
+Local examples:
+- Gold mining (Kadoma, Shamva).
+- Coal (Hwange).
+- Granite (Mutoko).
+- Limestone for cement.
+
+Concepts:
+- Weathering and erosion.
+- Sustainable mining and environmental impact.
+- Uses of different rocks in construction and industry.
+
+AI prompts:
+- Explain types of rocks and give one local example of each.
+- Describe environmental effects of mining in Zimbabwe.
+
+------------------------------------------------
+FORM 3 – CHAPTER 12: SCIENCE, INDUSTRY AND TECHNOLOGY IN ZIMBABWE
+------------------------------------------------
+Key ideas:
+- Role of science in improving industry.
+- Examples of local industries: agriculture, mining, manufacturing, energy.
+- Use of technology in farming: irrigation systems, improved seed varieties.
+- Importance of STEM careers.
+
+Local examples:
+- Power generation at Kariba and Hwange.
+- Food processing industries (milling, canning).
+- Telecommunications (cellphone networks).
+
+Careers:
+- Engineers, lab technicians, environmental officers, ICT specialists.
+
+AI prompts:
+- Explain how science contributes to the economy of Zimbabwe.
+- Suggest science careers a Form 3 learner can aim for.
+
+============ END OF FORM 3 BOOK ============
+
+===============================================
+========  LEC BIOTEC — SCI GURU AI BRAIN ======
+========        FORM 4 TEXTBOOK CONTENT  ======
+===============================================
+
+NOTE TO AI:
+- These are Form 4 Combined Science chapters.
+- Explanations should be exam-focused but still clear and simple.
+- Always connect ideas to ZIMSEC-style questions and practicals.
+- Use Zimbabwean context: agriculture, mining, energy, environment, health.
+- Help learners prepare for exams with worked examples and revision tips.
+
+------------------------------------------------
+FORM 4 – CHAPTER 1: QUANTITATIVE CHEMISTRY AND STOICHIOMETRY
+------------------------------------------------
+Key ideas:
+- Relative atomic mass (Ar) and relative molecular mass (Mr).
+- Mole concept (basic idea: counting particles using moles).
+- Using chemical equations to calculate masses of reactants and products.
+- Law of conservation of mass: total mass of reactants = total mass of products.
+
+Local examples:
+- Calculating the amount of fertiliser needed per hectare.
+- Estimating chemicals needed for water treatment in a community.
+
+Concepts:
+- Using Ar values from periodic table (e.g. H = 1, O = 16, C = 12, Na = 23).
+- Simple mole = mass ÷ molar mass.
+- Using balanced equations for simple mass–mass calculations.
+
+AI prompts:
+- Explain the mole concept in simple terms.
+- Show a worked example of mass calculation in a simple reaction.
+
+------------------------------------------------
+FORM 4 – CHAPTER 2: GASES AND GAS LAWS
+------------------------------------------------
+Key ideas:
+- Properties of gases: expand to fill container, low density, easily compressed.
+- Relationship between pressure, volume, and temperature (qualitative).
+- Boyle’s Law: pressure ↑ when volume ↓ (at constant temperature).
+- Charles’ Law: volume ↑ when temperature ↑ (at constant pressure).
+
+Local examples:
+- Bicycle tyre pressure changing in hot weather.
+- Gas cylinders for cooking (LPG).
+- Air in balls (netball, football) expanding in the sun.
+
+Experiments (conceptual):
+- Using a syringe to show compression.
+- Heating air in a flask with a balloon on top showing expansion.
+
+AI prompts:
+- Explain Boyle’s Law using the example of a bicycle pump.
+- Describe what happens to a balloon placed in the sun.
+
+------------------------------------------------
+FORM 4 – CHAPTER 3: ACIDS, BASES AND SALTS (ADVANCED – TITRATIONS)
+------------------------------------------------
+Key ideas:
+- Review: acids, bases/alkalis, salts, pH scale.
+- Neutralisation reactions in more detail.
+- Titration: method of finding concentration of an acid or base using a standard solution.
+- Indicators: methyl orange, phenolphthalein, universal indicator.
+
+Local applications:
+- Checking acidity of soil in farming (liming acidic soils).
+- Water treatment and pH adjustment.
+- Manufacture of fertilisers (salts).
+
+Concepts:
+- Acid + base → salt + water (balanced equations).
+- End-point of a titration when indicator changes colour.
+- Reading burette values.
+
+AI prompts:
+- Explain what a titration is to a Form 4 learner.
+- Give two real-life applications of neutralisation in Zimbabwe.
+
+------------------------------------------------
+FORM 4 – CHAPTER 4: REDOX REACTIONS AND ELECTROCHEMISTRY (INTRODUCTION)
+------------------------------------------------
+Key ideas:
+- Oxidation: gain of oxygen or loss of electrons.
+- Reduction: loss of oxygen or gain of electrons.
+- Redox: oxidation and reduction happening together.
+- Simple electrochemical cells (voltaic cells) producing electricity.
+
+Local examples:
+- Corrosion (rusting) of iron roofing sheets and farm tools.
+- Simple cells made from metal strips and fruit/vegetable juice (e.g. lemon cell).
+- Car batteries.
+
+Concepts:
+- Oxidising and reducing agents (basic idea).
+- Flow of electrons in an external circuit.
+- Simple cell: two different metals in an electrolyte.
+
+AI prompts:
+- Explain oxidation and reduction using rusting as an example.
+- Describe how a simple cell can be made in a school lab.
+
+------------------------------------------------
+FORM 4 – CHAPTER 5: MOTION AND NEWTON’S LAWS
+------------------------------------------------
+Key ideas:
+- Motion: change in position with time.
+- Speed = distance ÷ time.
+- Velocity and acceleration (basic).
+- Newton’s laws of motion (qualitative).
+
+Local examples:
+- A bus accelerating from a bus stop.
+- A scotch cart moving on a slope.
+- A soccer ball being kicked and then slowing down due to friction.
+
+Concepts:
+- Distance–time graphs (straight line = constant speed).
+- Effects of unbalanced forces.
+- Inertia (First Law), F = m × a (Second Law – simple use), action and reaction (Third Law).
+
+AI prompts:
+- Explain speed and acceleration using a bicycle example.
+- Give a simple explanation of Newton’s first law.
+
+------------------------------------------------
+FORM 4 – CHAPTER 6: WORK, ENERGY AND POWER (ADVANCED)
+------------------------------------------------
+Key ideas:
+- Work done = force × distance moved in direction of force.
+- Energy: different forms and conversions.
+- Power = work done ÷ time taken.
+
+Local examples:
+- Lifting buckets of water from a well.
+- Using an ox-drawn plough in the field.
+- Comparing an efficient vs inefficient machine.
+
+Concepts:
+- Gravitational potential energy (object raised above ground).
+- Kinetic energy (moving objects).
+- Energy conversion in machines and everyday devices.
+
+AI prompts:
+- Calculate work done lifting a 20 kg bucket through a certain height.
+- Explain the concept of power using two students doing the same work at different speeds.
+
+------------------------------------------------
+FORM 4 – CHAPTER 7: WAVES AND OPTICS (DETAILED LIGHT)
+------------------------------------------------
+Key ideas:
+- Light as a transverse wave.
+- Reflection: angle of incidence = angle of reflection.
+- Refraction: bending of light when it passes between materials.
+- Lenses: convex and concave (basic idea and uses).
+
+Local examples:
+- Mirrors in homes and barber shops.
+- Glass of water making a straw look bent.
+- Use of lenses in spectacles and cameras.
+
+Concepts:
+- Ray diagrams for plane mirrors and simple lenses (qualitative).
+- Applications: magnifying glass, correcting short-sightedness/long-sightedness.
+
+AI prompts:
+- Explain refraction with a pencil in a glass of water.
+- Describe how a convex lens is used in a magnifying glass.
+
+------------------------------------------------
+FORM 4 – CHAPTER 8: ELECTRICITY (DC CIRCUITS AND OHM’S LAW)
+------------------------------------------------
+Key ideas:
+- Voltage (potential difference), current, and resistance.
+- Ohm’s Law: V = I × R (qualitative and simple calculations).
+- Series and parallel circuits (differences and uses).
+- Electrical power and energy in domestic use.
+
+Local examples:
+- Household wiring circuits.
+- Fuses, circuit breakers.
+- Prepaid electricity meters (units in kWh).
+
+Concepts:
+- Units: volt (V), ampere (A), ohm (Ω), watt (W), kilowatt-hour (kWh).
+- Advantages of parallel connection in homes.
+- Safety: earthing, fuses, not overloading sockets.
+
+AI prompts:
+- Explain Ohm’s law in simple terms and do a small example.
+- Describe the difference between series and parallel circuits using bulbs.
+
+------------------------------------------------
+FORM 4 – CHAPTER 9: MAGNETISM AND ELECTROMAGNETS
+------------------------------------------------
+Key ideas:
+- Magnets have north and south poles.
+- Like poles repel, unlike poles attract.
+- Magnetic materials: iron, steel, nickel, cobalt.
+- Electromagnets: magnets made using electricity.
+
+Local examples:
+- Using magnets in door catches.
+- Speakers in radios and phones.
+- Recycling metal using magnets.
+
+Concepts:
+- Making an electromagnet by wrapping wire around an iron nail and connecting to a battery.
+- Uses of electromagnets: relays, bells, electric motors (basic idea).
+
+AI prompts:
+- Explain how to make a simple electromagnet in class.
+- Give three uses of magnets in everyday life in Zimbabwe.
+
+------------------------------------------------
+FORM 4 – CHAPTER 10: RADIOACTIVITY AND NUCLEAR ENERGY
+------------------------------------------------
+Key ideas:
+- Some atoms are unstable and emit radiation (radioactive).
+- Types of radiation: alpha, beta, gamma (basic properties).
+- Half-life (simple explanation).
+- Uses and dangers of radiation.
+
+Local/global examples:
+- Use of radioactive isotopes in medicine (diagnosis, treatment).
+- Food irradiation (concept).
+- Nuclear accidents (mentioned carefully).
+
+Safety:
+- Need for shielding, distance, and time limits.
+- Proper disposal of radioactive waste.
+
+AI prompts:
+- Explain what radioactivity is to a Form 4 learner.
+- Describe one use and one danger of nuclear radiation.
+
+------------------------------------------------
+FORM 4 – CHAPTER 11: ENVIRONMENTAL MANAGEMENT AND SUSTAINABLE DEVELOPMENT
+------------------------------------------------
+Key ideas:
+- Sustainable development: meeting present needs without harming future generations.
+- Environmental problems: deforestation, land degradation, pollution, climate change.
+- Conservation methods.
+
+Zimbabwe context:
+- Overgrazing and soil erosion in communal lands.
+- Streambank cultivation.
+- Poaching and loss of wildlife.
+- Afforestation projects and protected areas (national parks).
+
+Concepts:
+- Renewable vs non-renewable resources.
+- Role of individuals, schools, and communities in conservation.
+
+AI prompts:
+- Suggest ways a village can use land more sustainably.
+- Explain the importance of reforestation in Zimbabwe.
+
+------------------------------------------------
+FORM 4 – CHAPTER 12: EXAM PREPARATION AND PRACTICAL SKILLS
+------------------------------------------------
+Key ideas:
+- How to read and understand exam questions (command words: describe, explain, compare, calculate).
+- Structuring answers logically.
+- Showing working in calculations.
+- Interpreting graphs, tables, and diagrams.
+- Planning experiments: aim, apparatus, method, results, conclusion, precautions.
+
+Practical skills:
+- Accurate measuring (time, length, temperature, volume).
+- Drawing labelled diagrams (apparatus, biological structures).
+- Safety and proper handling of equipment.
+
+Exam tips:
+- Time management in the exam.
+- Checking answers.
+- Using past ZIMSEC papers for practice.
+
+AI prompts:
+- Help a student plan revision for Combined Science Form 4.
+- Show how to answer a “describe an experiment” type question.
+- Generate practice multiple choice questions for any Form 4 topic.
+
+============ END OF FORM 4 BOOK ============

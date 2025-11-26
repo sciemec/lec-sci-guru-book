@@ -1,0 +1,16 @@
+{
+  "name": "LEC Biotec AI Tutor",
+  "short_name": "LEC Tutor",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#003366",
+  "background_color": "#e9f0ff",
+  "icons": [
+    {
+      "src": "assets/lec-logo.jpg",
+      "type": "image/jpg",
+      "sizes": "512x512"
+    }
+  ]
+}
